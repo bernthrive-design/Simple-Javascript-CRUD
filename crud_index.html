@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Read</title>
+    <link rel="stylesheet" href="crud_style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Goldman:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+</head>
+<body>
+    <main class="contents">
+        <p id="instanceCount"></p>
+        <!-- form -->
+        <section id="formContainer">
+            <h2 class="title">Create, Read, Update, Delete</h2>
+            <form action="" class="myform" id="formElement">
+                <label for="userInput">Name :</label>
+                <input type="text" id="userInput" placeholder="Who is writing today">
+                <label for="textInput">Write a message :</label>
+                <textarea id="textInput" placeholder="Write your message here"></textarea>
+                <input type="submit" class="submitbtn">
+            </form>
+        </section>
+        <!-- display -->
+        <section id="displayUpdate">
+            <div class="board-header">
+                <input type="text" class="search-bar" id="searchBar" placeholder="Search">
+            </div>
+            <!-- <h3>bugs known: 🎉none</h3> -->
+            <ul class="text-messages">
+                <!-- <li class="output">
+                    <fieldset class="message-container">
+                        <legend class="user">Sepuh Coding</legend>
+                        <p class="mess$$age">Contoh textbox</p>
+                        <p class="date">9/9/2025 7:53:12</p>
+                        <p class="index"></p>
+                    </fieldset>
+                    <div class="message-elements">
+                        <div class="tools">
+                            <box-icon type='solid' name='message-x' class="delete" color="#ccc"></box-icon>
+                            <box-icon type='solid' name='edit-alt' class="edit" color="#ccc"></box-icon>
+                        </div>
+                    </div>
+                </li> -->
+            </ul>
+        </section>
+        <p class="warn">Complete Forms</p>
+    </main>
+    
+    <script src="crud_script.js"></script>
+</body>
+</html>
